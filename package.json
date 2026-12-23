@@ -1,0 +1,1 @@
+{"name":"nba2k27-browser-guide","private":true,"scripts":{"dev":"next dev","build":"next build","start":"next start","indexnow":"node scripts/indexnow.mjs"},"dependencies":{"next":"^16.0.0","react":"^19.0.0","react-dom":"^19.0.0"}}
