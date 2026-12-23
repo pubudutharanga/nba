@@ -19,7 +19,10 @@ export const metadata = {
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 } },
   openGraph: { type: "website", locale: "en_US", siteName: SITE_NAME, images: [ogImage(1)] },
   twitter: { card: "summary_large_image" },
-  ...(process.env.BING_VERIFICATION && { verification: { other: { "msvalidate.01": process.env.BING_VERIFICATION } } }),
+  verification: {
+    google: process.env.GOOGLE_VERIFICATION || "-V0RKnDbdKZRh-fAsPHmz3mZXuzZtEjYbXh0m-s5NOk",
+    ...(process.env.BING_VERIFICATION && { other: { "msvalidate.01": process.env.BING_VERIFICATION } }),
+  },
 };
 
 export default function RootLayout({ children }) {
